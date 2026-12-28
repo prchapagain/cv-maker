@@ -2,6 +2,8 @@
 
 A modern, privacy-first, browser-based CV & Resume builder with instant live preview, multiple customizable templates, auto-save, JSON backup/import, and crisp PDF/PNG export. Built with pure HTML, CSS, and JavaScript — no build step required.
 
+**Live Demo:** [prchapagain.github.io/cv-maker](https://prchapagain.github.io/cv-maker/)
+
 ## Features
 
 - **Real-Time Live Preview** — See every edit immediately on a scaled A4 or US Letter canvas (no "Generate CV" button needed).
